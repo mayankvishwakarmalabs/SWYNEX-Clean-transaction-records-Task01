@@ -1,0 +1,18 @@
+step,check,value,notes
+1,Raw rows read,525,Raw_Data not changed
+2,Exact duplicate rows removed (first copy kept),25,Row is duplicate only if all 8 fields match
+3,Rows after duplicate removal,500,Raw rows minus duplicates
+4,Order IDs still repeated after dedup,0,Inspection only. 0 means every repeated order ID was an exact copy
+5,Rows with invalid date (after dedup),10,Moved to Quarantined
+6,Rows with missing unit_price (after dedup),8,Moved to Quarantined
+7,Rows with BOTH problems,1,"Counted in both lines above, quarantined once"
+8,Rows with bad price value or bad quantity,0,Extra safety check
+9,Total rows quarantined,17,Rows in Quarantined sheet
+10,Accepted (clean) rows,483,Rows for Clean_Data
+11,Category labels fixed (accepted rows),8,e.g. 'home ' -> 'Home'
+12,Returned rows in Clean_Data (revenue = 0),39,Kept in the clean data
+13,Total revenue of Clean_Data,699180,"quantity x unit_price, non-returned only"
+14,Rows pasted in Clean_Data sheet,483,Should equal accepted rows
+15,Clean_Data rows match accepted rows?,OK,Check
+16,Reconciliation: accepted + duplicates + quarantined,525,Must equal raw rows
+17,Reconciliation check,OK,Check
