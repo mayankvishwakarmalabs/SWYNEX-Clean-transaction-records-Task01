@@ -1,4 +1,4 @@
-# Task 01 - Clean Transaction Records (Excel only)
+# Task 01 - Clean Transaction Records
 
 Data Analyst Internship (Swynex) -  Only Microsoft Excel was used (no code).
 
