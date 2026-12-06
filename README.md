@@ -1,7 +1,6 @@
 # Task 01 - Clean Transaction Records (Excel only)
 
-Data Analyst Internship (Swynex) - practice project.
-All data is **synthetic / fictional practice data**. Only Microsoft Excel was used (no code).
+Data Analyst Internship (Swynex) -  Only Microsoft Excel was used (no code).
 
 ## Files
 | File | What it is |
